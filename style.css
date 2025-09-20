@@ -1,0 +1,28 @@
+.custom-black{
+    background-color: black;
+    color: white;
+}
+h1,h2,h3,h4,h5{
+    font-family: monospace;
+
+}
+
+p{
+    font-family: monospace;
+}
+
+.nav-link{
+    font-family: monospace;
+    font-size: x-large;
+}
+
+.navbar-brand{
+    font-family: monospace;
+}
+
+#project1,#project2,#project3{
+    border-radius: 10px;
+    border-color: brown;
+    border: 1px;
+    background-color: rgb(221, 218, 218);
+}
